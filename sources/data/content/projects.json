@@ -1,0 +1,184 @@
+[
+  {
+    "title": "Year One: Tiny Ishita",
+    "titleSmall": [
+      "Year",
+      "One"
+    ],
+    "url": "#year-1",
+    "attributes": {
+      "role": [
+        "official cutie",
+        "professional crier"
+      ],
+      "with": [
+        "Mom",
+        "Dad"
+      ]
+    },
+    "distinctions": [
+      "fwa"
+    ],
+    "images": [
+      "threejs-journey-1.ktx",
+      "threejs-journey-2.ktx",
+      "threejs-journey-3.ktx",
+      "threejs-journey-4.ktx",
+      "threejs-journey-5.ktx"
+    ]
+  },
+  {
+    "title": "Year Five: Crayon Era",
+    "titleSmall": [
+      "Year",
+      "Five"
+    ],
+    "url": "#year-5",
+    "attributes": {
+      "role": "wall-graffiti artist",
+      "with": "the family fridge"
+    },
+    "distinctions": [
+      "awwwards",
+      "fwa"
+    ],
+    "images": [
+      "bonhomme-10-ans-1.ktx",
+      "bonhomme-10-ans-2.ktx",
+      "bonhomme-10-ans-3.ktx"
+    ]
+  },
+  {
+    "title": "Year Ten: Best Friends",
+    "titleSmall": [
+      "Year Ten"
+    ],
+    "url": "#year-10",
+    "attributes": {
+      "role": "playground legend",
+      "at": "School",
+      "with": "the squad"
+    },
+    "distinctions": [
+      "awwwards"
+    ],
+    "images": [
+      "madbox-1.ktx",
+      "madbox-2.ktx",
+      "madbox-3.ktx"
+    ]
+  },
+  {
+    "title": "Year Thirteen: Teen Mode",
+    "titleSmall": [
+      "Year 13"
+    ],
+    "url": "#year-13",
+    "attributes": {
+      "role": "drama enthusiast",
+      "at": "the group chat",
+      "with": "your inner circle"
+    },
+    "distinctions": [
+      "awwwards",
+      "fwa"
+    ],
+    "images": [
+      "luni-1.ktx",
+      "luni-2.ktx",
+      "luni-3.ktx",
+      "luni-4.ktx"
+    ]
+  },
+  {
+    "title": "Year Sixteen: Sweet Sixteen",
+    "titleSmall": [
+      "Sweet 16"
+    ],
+    "url": "#year-16",
+    "attributes": {
+      "role": "main character",
+      "at": "every photo"
+    },
+    "distinctions": [],
+    "images": [
+      "scout-1.ktx",
+      "scout-2.ktx",
+      "scout-3.ktx"
+    ]
+  },
+  {
+    "title": "Year Eighteen: Adulting Begins",
+    "titleSmall": [
+      "Year",
+      "18"
+    ],
+    "url": "#year-18",
+    "attributes": {
+      "role": [
+        "voter",
+        "ID flexer"
+      ],
+      "at": "the real world"
+    },
+    "distinctions": [
+      "awwwards",
+      "cssda",
+      "fwa"
+    ],
+    "images": [
+      "prior-1.ktx",
+      "prior-2.ktx",
+      "prior-3.ktx"
+    ]
+  },
+  {
+    "title": "Year Nineteen: Almost There",
+    "titleSmall": "Year 19",
+    "url": "#year-19",
+    "attributes": {
+      "role": [
+        "vibes curator",
+        "midnight philosopher"
+      ],
+      "at": "wherever the night took you"
+    },
+    "distinctions": [
+      "awwwards",
+      "cssda",
+      "fwa"
+    ],
+    "images": [
+      "orano-1.ktx",
+      "orano-2.ktx",
+      "orano-3.ktx"
+    ]
+  },
+  {
+    "title": "Year Twenty: Welcome",
+    "titleSmall": [
+      "Year",
+      "Twenty"
+    ],
+    "url": "#year-20",
+    "attributes": {
+      "role": [
+        "birthday girl"
+      ],
+      "at": "right here, right now",
+      "with": [
+        "everyone who loves you"
+      ]
+    },
+    "distinctions": [
+      "awwwards",
+      "cssda",
+      "fwa"
+    ],
+    "images": [
+      "citrix-redbull-1.ktx",
+      "citrix-redbull-2.ktx",
+      "citrix-redbull-3.ktx"
+    ]
+  }
+]

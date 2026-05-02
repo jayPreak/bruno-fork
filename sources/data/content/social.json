@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Cake",
+    "url": "#cake",
+    "align": "right"
+  },
+  {
+    "name": "Gifts",
+    "url": "#gifts",
+    "align": "right"
+  },
+  {
+    "name": "Cards",
+    "url": "#cards",
+    "align": "right"
+  },
+  {
+    "name": "Photos",
+    "url": "#photos",
+    "align": "right"
+  },
+  {
+    "name": "Wishes",
+    "url": "#wishes",
+    "align": "right"
+  },
+  {
+    "name": "Cheers",
+    "url": "#cheers",
+    "align": "right"
+  },
+  {
+    "name": "Friends",
+    "url": "#friends",
+    "align": "left"
+  },
+  {
+    "name": "Family",
+    "url": "#family",
+    "align": "left"
+  }
+]

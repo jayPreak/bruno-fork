@@ -1,0 +1,234 @@
+[
+  [
+    "landingLeave",
+    "Off to the party!",
+    "Leave the welcome mat and start exploring.",
+    1
+  ],
+  [
+    "areas",
+    "Birthday Tour Guide",
+    "Visit every spot in Ishita's birthday world.",
+    13,
+    true
+  ],
+  [
+    "projects",
+    "Memory Lane Master",
+    "Visit every <strong>year</strong> from 1 to 20.",
+    8,
+    true
+  ],
+  [
+    "lab",
+    "Scrapbook Complete",
+    "Open every <strong>memory</strong> in the album.",
+    13,
+    true
+  ],
+  [
+    "cookie",
+    "First slice of cake",
+    "Grab your <strong>first</strong> piece.",
+    1
+  ],
+  [
+    "cookie",
+    "Sugar rush",
+    "Down <strong>10</strong> slices.",
+    10
+  ],
+  [
+    "cookie",
+    "Cake monster",
+    "Demolish <strong>100</strong> slices.",
+    100
+  ],
+  [
+    "cookie",
+    "Diabetes incoming",
+    "Crush <strong>1000</strong> slices. Why, Ishita.",
+    1000
+  ],
+  [
+    "whisper",
+    "Leave a birthday note",
+    "Send Ishita a sweet whisper.",
+    1
+  ],
+  [
+    "sea",
+    "Pool party",
+    "Cannonball into the water.",
+    1
+  ],
+  [
+    "upsideDown",
+    "Tipsy already?",
+    "Get the car upside down.",
+    1
+  ],
+  [
+    "frontFlip",
+    "Champagne flip",
+    "Front flip and stick the landing.",
+    1
+  ],
+  [
+    "backFlip",
+    "Twenty and fearless",
+    "Back flip and stick the landing.",
+    1
+  ],
+  [
+    "suspensions",
+    "Dance floor moves",
+    "Bounce the suspensions like it's the dance floor.",
+    4
+  ],
+  [
+    "honk",
+    "Birthday horn",
+    "Honk to wish her a happy one. <strong>10</strong> times.",
+    10
+  ],
+  [
+    "explosiveCrates",
+    "Confetti cannon!",
+    "Blow up every party crate.",
+    20,
+    true
+  ],
+  [
+    "goHigh",
+    "Cake stack high score",
+    "Reach <strong>15 meters</strong> in the air.",
+    15
+  ],
+  [
+    "strike",
+    "Birthday bowling",
+    "Strike on her 20th. Iconic.",
+    1
+  ],
+  [
+    "toiletDown",
+    "Too much punch",
+    "Knock that bathroom over. We've all been there.",
+    1
+  ],
+  [
+    "circuitFinish",
+    "Gift bag participation",
+    "Finish a lap.",
+    1
+  ],
+  [
+    "circuitFinishFast",
+    "Twenty-second flash",
+    "Finish a lap in less than <strong>30s</strong>.",
+    1
+  ],
+  [
+    "circuitLeaderboard",
+    "Top of the guest list",
+    "Make it onto the leaderboard.",
+    1
+  ],
+  [
+    "fullDay",
+    "Stayed for the after-party",
+    "Spend a full day cycle here.",
+    1
+  ],
+  [
+    "distanceDriven",
+    "Walk to the cake",
+    "Drive 1km.",
+    1
+  ],
+  [
+    "distanceDriven",
+    "Errand for ice cream",
+    "Drive 10km.",
+    10
+  ],
+  [
+    "distanceDriven",
+    "All the way home",
+    "Drive 100km.",
+    100
+  ],
+  [
+    "sacrifice",
+    "Wish on the candle",
+    "Make a wish at the altar.",
+    1
+  ],
+  [
+    "cataclysm",
+    "Surprise!!!",
+    "Witness a birthday cataclysm.",
+    1
+  ],
+  [
+    "weatherSnow",
+    "Winter birthday vibes",
+    "Catch a snowy moment.",
+    1
+  ],
+  [
+    "weatherRain",
+    "Rain on her parade",
+    "Catch a rainy moment.",
+    1
+  ],
+  [
+    "lightning",
+    "Birthday electricity",
+    "Get zapped by lightning. Spooky 20.",
+    1
+  ],
+  [
+    "waterfall",
+    "Treasure hunt",
+    "Look for the secret. Worth it?",
+    1
+  ],
+  [
+    "fan",
+    "She's your biggest fan",
+    "Spawn a fan.",
+    1
+  ],
+  [
+    "reset",
+    "Tidy up before mom comes",
+    "Reset everything to its place.",
+    1
+  ],
+  [
+    "statueDown",
+    "Tear down the cringe",
+    "Knock down the statue of her exes' opinions.",
+    1
+  ],
+  [
+    "konami",
+    "Up up down down…",
+    "You know the rest. Birthday cheat code.",
+    1
+  ],
+  [
+    "debug",
+    "Sneaky friend",
+    "Found the debug menu, you nerd.",
+    1
+  ],
+  [
+    "hacker",
+    "The unreachable wish",
+    "This one isn't for mortals.",
+    1
+  ]
+]

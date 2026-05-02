@@ -1,5 +1,7 @@
 import * as THREE from 'three/webgpu'
 import { color, float, Fn, instancedArray, mix, normalWorld, positionGeometry, step, texture, uniform, uv, vec2, vec3, vec4 } from 'three/tsl'
+import { FontLoader } from 'three/addons/loaders/FontLoader.js'
+import { TextGeometry } from 'three/addons/geometries/TextGeometry.js'
 import { Inputs } from '../../Inputs/Inputs.js'
 import { InteractivePoints } from '../../InteractivePoints.js'
 import { Area } from './Area.js'
@@ -23,18 +25,86 @@ export class LandingArea extends Area
 
     setLetters()
     {
+        this.birthdayMeshes = []
+
         const references = this.references.items.get('letters')
 
+        // Use one original letter as the canonical reference for rotation/size/orientation.
+        const sample = references[0]
+        const sampleBox = new THREE.Box3().setFromObject(sample)
+        const sampleSize = new THREE.Vector3()
+        sampleBox.getSize(sampleSize)
+        const letterHeight = sampleSize.y          // ~ height of a single letter
+        const letterDepth = Math.min(sampleSize.x, sampleSize.z)  // thinner of the two — letter thickness
+
+        // Center of the whole BRUNO SIMON cluster (XZ position, ground Y from sample)
+        const clusterBox = new THREE.Box3()
+        for(const reference of references)
+            clusterBox.union(new THREE.Box3().setFromObject(reference))
+        const center = new THREE.Vector3()
+        clusterBox.getCenter(center)
+        center.y = sampleBox.min.y // sit letters on the same ground level as originals
+
+        // World rotation of the original letter row — copy onto our new meshes
+        const sampleQuat = new THREE.Quaternion()
+        sample.getWorldQuaternion(sampleQuat)
+
+        console.log('[BIRTHDAY] sample size:', sampleSize.toArray(), 'cluster center:', center.toArray(), 'letterHeight:', letterHeight, 'count:', references.length)
+
+        // Hide originals + disable their physics colliders
         for(const reference of references)
         {
+            reference.visible = false
             const physical = reference.userData.object.physical
-            physical.colliders[0].setActiveEvents(this.game.RAPIER.ActiveEvents.CONTACT_FORCE_EVENTS)
-            physical.colliders[0].setContactForceEventThreshold(5)
-            physical.onCollision = (force, position) =>
-            {
-                this.game.audio.groups.get('hitBrick').playRandomNext(force, position)
-            }
+            try { physical.colliders[0].setEnabled(false) } catch(e) {}
         }
+
+        // Build new 3D text where the originals were
+        const loader = new FontLoader()
+        loader.load('/fonts/helvetiker_bold.typeface.json', (font) =>
+        {
+            const buildLine = (str, lineIndex) =>
+            {
+                const geometry = new TextGeometry(str, {
+                    font,
+                    size: letterHeight * 0.9,
+                    depth: letterDepth * 0.6,
+                    curveSegments: 6,
+                    bevelEnabled: true,
+                    bevelThickness: 0.03,
+                    bevelSize: 0.02,
+                    bevelSegments: 2,
+                })
+                // Move geometry so origin is at bottom-front-center of the text
+                geometry.computeBoundingBox()
+                const bb = geometry.boundingBox
+                const offsetX = -(bb.max.x + bb.min.x) / 2  // center along X (text length)
+                const offsetY = -bb.min.y                    // bottom at y=0
+                const offsetZ = -(bb.max.z + bb.min.z) / 2  // center thickness
+                geometry.translate(offsetX, offsetY, offsetZ)
+
+                const material = new THREE.MeshStandardMaterial({
+                    color: 0xff66aa,
+                    metalness: 0.2,
+                    roughness: 0.5,
+                    emissive: 0x441133,
+                })
+                const mesh = new THREE.Mesh(geometry, material)
+                // Apply same world rotation as original letters (so text stands up correctly)
+                mesh.quaternion.copy(sampleQuat)
+                mesh.position.copy(center)
+                // Stack lines vertically (lineIndex 0 = bottom, 1 = top)
+                mesh.position.y += lineIndex * letterHeight * 1.15
+                mesh.name = 'birthdayText:' + str
+                mesh.visible = false
+                this.game.scene.add(mesh)
+                this.birthdayMeshes.push(mesh)
+                return mesh
+            }
+
+            buildLine('ISHITA', 0)          // bottom line
+            buildLine('HAPPY BIRTHDAY', 1)  // top line
+        }, undefined, (err) => console.error('[BIRTHDAY] font load failed:', err))
     }
 
     setKiosk()
@@ -269,5 +339,12 @@ export class LandingArea extends Area
     update()
     {
         this.localTime.value += this.game.ticker.deltaScaled * 0.1
+
+        if(this.birthdayMeshes.length > 0 && this.game.reveal.step >= 2)
+        {
+            for(const mesh of this.birthdayMeshes)
+                mesh.visible = true
+            this.birthdayMeshes = []
+        }
     }
 }
