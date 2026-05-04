@@ -37,7 +37,7 @@ export class LandingArea extends Area
         const letterHeight = sampleSize.y          // ~ height of a single letter
         const letterDepth = Math.min(sampleSize.x, sampleSize.z)  // thinner of the two — letter thickness
 
-        // Center of the whole BRUNO SIMON cluster (XZ position, ground Y from sample)
+        // Center of the whole letter cluster (XZ position, ground Y from sample)
         const clusterBox = new THREE.Box3()
         for(const reference of references)
             clusterBox.union(new THREE.Box3().setFromObject(reference))
