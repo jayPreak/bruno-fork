@@ -35,7 +35,6 @@ export class LabArea extends Area
         this.state = LabArea.STATE_CLOSED
 
         this.setSounds()
-        this.setInteractivePoint()
         this.setInputs()
         this.setCinematic()
         this.setShadeMix()

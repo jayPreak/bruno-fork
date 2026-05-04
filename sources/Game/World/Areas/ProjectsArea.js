@@ -34,7 +34,6 @@ export class ProjectsArea extends Area
         this.state = ProjectsArea.STATE_CLOSED
 
         this.setSounds()
-        this.setInteractivePoint()
         this.setInputs()
         this.setCinematic()
         this.setShadeMix()
