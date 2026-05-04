@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "folio",
+      "runtimeExecutable": "/Users/jayeshbhushan/.local/share/mise/installs/node/20.20.1/bin/node",
+      "runtimeArgs": ["./node_modules/.bin/vite", "--mode", "development"],
+      "port": 1234
+    }
+  ]
+}
